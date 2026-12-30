@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "302111682879",
+    "firebase_url": "https://rnfirebasenew-e6098-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rnfirebasenew-e6098",
+    "storage_bucket": "rnfirebasenew-e6098.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302111682879:android:7b64d2cbe9e39e5a29638a",
+        "android_client_info": {
+          "package_name": "com.coffeeshop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "302111682879-dumm1jlq6dmaufejb2luvug9f23erf52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEJC3Kiq6V9NQ-hzV4rXb4wTkyy4RNunk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "302111682879-dumm1jlq6dmaufejb2luvug9f23erf52.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302111682879:android:928b35bfb5bb513929638a",
+        "android_client_info": {
+          "package_name": "com.reactnative"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "302111682879-dumm1jlq6dmaufejb2luvug9f23erf52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEJC3Kiq6V9NQ-hzV4rXb4wTkyy4RNunk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "302111682879-dumm1jlq6dmaufejb2luvug9f23erf52.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
